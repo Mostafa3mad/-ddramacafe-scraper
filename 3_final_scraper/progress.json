@@ -1,0 +1,39 @@
+{
+  "completed_series": {
+    "مسلسل المنطقة الحمراء": {
+      "name": "مسلسل المنطقة الحمراء",
+      "episodes": 0,
+      "seasons": 1,
+      "completed_at": "2026-11-23 03:24:31"
+    },
+    "مسلسل-سيوف-العرب": {
+      "name": "مسلسل سيوف العرب",
+      "episodes": 10,
+      "seasons": 1,
+      "completed_at": "2026-11-23 03:25:46"
+    },
+    "كلبش": {
+      "name": "كلبش",
+      "episodes": 30,
+      "seasons": 2,
+      "completed_at": "2026-11-23 03:26:02"
+    },
+    "مسلسل سيوف العرب": {
+      "name": "مسلسل سيوف العرب",
+      "category": "",
+      "episodes": 10,
+      "seasons": 1,
+      "completed_at": "2026-11-23 05:57:10"
+    },
+    "مسلسل-اش-اش": {
+      "name": "مسلسل اش اش",
+      "category": "مسلسلات رمضان 2025",
+      "episodes": 30,
+      "seasons": 1,
+      "completed_at": "2026-11-23 05:57:32"
+    }
+  },
+  "failed_series": {},
+  "last_updated": "2026-11-23 05:57:32",
+  "total_episodes_saved": 80
+}
